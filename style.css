@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55, #4776e6);
+    padding: 20px;
+}
+
+.weather-container {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px 30px;
+    text-align: center;
+    color: white;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.weather-container h1 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.subtitle {
+    margin: 8px 0 25px;
+    color: #d5e3f5;
+    font-size: 13px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 13px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+.searc.search-box button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 12px;
+    background: #62c5ff;
+    color: #10243a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
